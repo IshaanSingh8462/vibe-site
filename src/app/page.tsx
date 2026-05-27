@@ -48,7 +48,7 @@ export default function HomePage() {
 
             <p className="mb-8 max-w-2xl text-lg text-gray-600">
               A minimalist Next.js starter built with App Router and
-              Tailwind CSS. Easy to customize and scale.
+              Tailwind CSS. Easy to customize and scale. Also, I edited this part in myself.
             </p>
 
             <div className="flex flex-wrap gap-4">
