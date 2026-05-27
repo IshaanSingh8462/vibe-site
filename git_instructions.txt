@@ -1,0 +1,15 @@
+##How to upload to Git:
+
+1. git init (initializes git repo)
+2. git add . (collects all files)
+3. git commit -m "Initial Commit"   (First committed files)
+4. Create GitHub Repo on Website - No README.md or extra files (already made) - name it Same as Project File (vibe-code)
+5. git branch -M main  (make sure main branch is called 'main')
+6. git remote add origin https://github.com/name/project-name.git  (connect project to GitHub Repo)
+7. git push -u origin main  (push all files to GitHub Repo - Complete Setup!!)
+
+##Updating Repo
+
+1. git add .  (collect all files that are new)
+2. git commit -m "new commit"   (commit changes)
+3. git push     (push all committed files)
